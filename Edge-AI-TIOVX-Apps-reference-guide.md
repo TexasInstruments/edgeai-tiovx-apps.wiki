@@ -129,9 +129,10 @@ Features Supported
 * Linux Display using DRM
 * End to End multi-channel AI pipelines
 * SDE and DOF pipelines
+* OpenMAX integration for codec on QNX
 
 Upcoming Features
 -----------------
 
-* OpenMAX integration for codec on QNX
+* Support for multi graph execution
 * OpenGL integration for GPU
