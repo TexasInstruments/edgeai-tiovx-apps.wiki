@@ -50,7 +50,7 @@ And exposes a simple config data structure for user
 
 TEE Module
 ----------
-One source pad and only connect to one sink pad. On node output cannot be give to multiple inputs because of this limitation. To enable this we have introduced a special module called TEE, which can replicated a input source pad into n number of source pads like depicted below
+One source pad can only connect to one sink pad. One node output cannot be give to multiple inputs because of this limitation. To enable this we have introduced a special module called TEE, which can replicated a input source pad into n number of source pads like depicted below
 
 ![image](https://github.com/TexasInstruments/edgeai-tiovx-apps/assets/87991069/6d940a7d-d4ca-4e57-bb44-da52c4e34037)
 
